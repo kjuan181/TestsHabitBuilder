@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="1" name="Agregar hábito reutilizando sesión" skipped="0" tests="1" time="179.91" timestamp="2025-11-12 01:30:46"><testcase name="Agregar &quot;Beber 8 vasos de agua&quot; sin volver a loguear"><failure message="&#13;&#10;Expected: an element that is visible&#13;&#10;     but: no matching element found by [Pestaña Explorar located with: //button[@role='tab' and normalize-space(.)='Explorar']]" type="java.lang.AssertionError">&#13;
+Expected: an element that is visible&#13;
+     but: no matching element found by [Pestaña Explorar located with: //button[@role='tab' and normalize-space(.)='Explorar']]</failure><system-err>&#13;
+Expected: an element that is visible&#13;
+     but: no matching element found by [Pestaña Explorar located with: //button[@role='tab' and normalize-space(.)='Explorar']]&#13;
+task.AgregarHabitoExplorarTask.performAs(AgregarHabitoExplorarTask.java:23)&#13;
+stepsDefinitions.RegistroLoginAgregarHabitoStepDefinitions.agregaDesdeExplorar(RegistroLoginAgregarHabitoStepDefinitions.java:100)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)&#13;
+</system-err></testcase></testsuite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="1" name="Registro, Login y agregar hábito desde Explorar" skipped="0" tests="1" time="114.2" timestamp="2025-11-12 01:38:20"><testcase name="Registrar, iniciar sesión y agregar &quot;Beber 8 vasos de agua&quot; a Mis Hábitos"><failure message="&#13;&#10;Expected: an element that is clickable&#13;&#10;     but: no matching element found by [Botón Agregar del hábito 'Beber 8 vasos de agua' located with: //h3[normalize-space(.)='Beber 8 vasos de agua']/ancestor::div[contains(@class,'flex')][1]//button[contains(normalize-space(.),'Agregar')]] was not clickable" type="java.lang.AssertionError">&#13;
+Expected: an element that is clickable&#13;
+     but: no matching element found by [Botón Agregar del hábito 'Beber 8 vasos de agua' located with: //h3[normalize-space(.)='Beber 8 vasos de agua']/ancestor::div[contains(@class,'flex')][1]//button[contains(normalize-space(.),'Agregar')]] was not clickable</failure><system-err>&#13;
+Expected: an element that is clickable&#13;
+     but: no matching element found by [Botón Agregar del hábito 'Beber 8 vasos de agua' located with: //h3[normalize-space(.)='Beber 8 vasos de agua']/ancestor::div[contains(@class,'flex')][1]//button[contains(normalize-space(.),'Agregar')]] was not clickable&#13;
+task.AgregarHabitoExplorarTask.performAs(AgregarHabitoExplorarTask.java:23)&#13;
+stepsDefinitions.RegistroLoginAgregarHabitoStepDefinitions.agregaDesdeExplorar(RegistroLoginAgregarHabitoStepDefinitions.java:100)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)&#13;
+</system-err></testcase></testsuite>

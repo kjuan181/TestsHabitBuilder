@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="1" name="Añadir hábito desde Explorar" skipped="0" tests="1" time="74.49" timestamp="2025-11-12 01:04:03"><testcase name="Agregar &quot;Beber 8 vasos de agua&quot; a Mis Hábitos"><failure message="&#13;&#10;Expected: an element that is visible&#13;&#10;     but: no matching element found by [Header con título de la app located with: //header//h1[contains(.,'HabitBuilder')]]" type="java.lang.AssertionError">&#13;
+Expected: an element that is visible&#13;
+     but: no matching element found by [Header con título de la app located with: //header//h1[contains(.,'HabitBuilder')]]</failure><system-err>&#13;
+Expected: an element that is visible&#13;
+     but: no matching element found by [Header con título de la app located with: //header//h1[contains(.,'HabitBuilder')]]&#13;
+stepsDefinitions.AgregarHabitoExplorarStepDefinitions.elUsuarioHaIniciadoSesion(AgregarHabitoExplorarStepDefinitions.java:54)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)&#13;
+</system-err></testcase></testsuite>
